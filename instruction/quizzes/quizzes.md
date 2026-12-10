@@ -120,11 +120,11 @@ What is the **Fermi Paradox**?
 ```
 
 ```masteryls
-{"id":"681edaf2-8c77-46cc-8014-f3ed1634b199", "title":"File submission", "type":"file-submission", "allowComment":true "gradingCriteria":"it must have a cat" }
+{"id":"681edaf2-8c77-46cc-8014-f3ed1634b199", "title":"File submission", "type":"file-submission", "allowComment":true, "gradingCriteria":"it must have a cat" }
 Provide a screen capture of your testing results.
 ```
 
 ```masteryls
-{"id":"b4efafcb-d03f-40fc-bbda-87c19a48a6cc","title":"URL submission","type":"url-submission","allowComment":true}
+{"id":"b4efafcb-d03f-40fc-bbda-87c19a48a6cc","title":"URL submission","type":"url-submission","allowComment":true, "gradingCriteria":"it must have a cat"}
 Provide the URL of your production website.
 ```
