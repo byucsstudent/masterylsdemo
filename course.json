@@ -61,7 +61,6 @@
           "id": "3a6127b6-eb69-4fb9-bb09-b45d6f8a39d8",
           "state": "published",
           "interactions": [
-            "6b1d1b1e-3d9a-4c2a-9d3e-2f2a7c9a1b44",
             "a3b2a9f8-25e3-4ca4-8cca-42f3eb20537d",
             "a3b2a9f8-25e3-4ca4-8cca-42f3eb20537e",
             "b1de730b-9331-4e2f-8c7b-b8ff66a51a06",
@@ -74,7 +73,8 @@
             "bd56d044-03ce-45f2-b004-462c911ce27d",
             "a29bf0da-4f3d-4219-9795-c6c1799c7dc6",
             "681edaf2-8c77-46cc-8014-f3ed1634b199",
-            "b4efafcb-d03f-40fc-bbda-87c19a48a6cc"
+            "b4efafcb-d03f-40fc-bbda-87c19a48a6cc",
+            "6b1d1b1e-3d9a-4c2a-9d3e-2f2a7c9a1b44"
           ],
           "description": ""
         },
