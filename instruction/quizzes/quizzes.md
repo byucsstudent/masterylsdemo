@@ -1,14 +1,6 @@
 
 # Interactions
 
-```masteryls
-{"id":"6b1d1b1e-3d9a-4c2a-9d3e-2f2a7c9a1b44", "title":"Submit your chess server", "type":"github-submission", "syncGrade":true, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. They all should be check and follow the pattern of the work item to do followed by what they did for the deliverable.\n- Examine the code and find where each of the deliverable items are located\n- Give feed back on the success/quality/effort of the work for each item"}
-
-Push the HTML skeleton to your GitHub repository. Then provide URL for your repository.
-
-_Example: https://github.com/myaccount/startup_
-```
-
 
 ```masteryls
 {"id":"a3b2a9f8-25e3-4ca4-8cca-42f3eb20537d", "title":"Multiple choice", "type":"multiple-choice" }
@@ -135,4 +127,13 @@ Provide a screen capture of your testing results.
 ```masteryls
 {"id":"b4efafcb-d03f-40fc-bbda-87c19a48a6cc","title":"URL submission","type":"url-submission","allowComment":true, "gradingCriteria":"it must have a cat"}
 Provide the URL of your production website.
+```
+
+
+```masteryls
+{"id":"6b1d1b1e-3d9a-4c2a-9d3e-2f2a7c9a1b44", "title":"GitHub submission", "type":"github-submission", "syncGrade":true, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. They all should be check and follow the pattern of the work item to do followed by what they did for the deliverable.\n- Examine the code and find where each of the deliverable items are located\n- Give feed back on the success/quality/effort of the work for each item"}
+
+Push the HTML skeleton to your GitHub repository. Then provide URL for your repository.
+
+_Example: https://github.com/webprogramming260/simon-html_
 ```
