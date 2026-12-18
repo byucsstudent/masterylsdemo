@@ -2,7 +2,7 @@
 # Interactions
 
 ```masteryls
-{"id":"5e2b9c41-7a3d-4f6e-9b18-c4d2e7a0f953", "title":"GitHub Questions", "type":"github-questions", "questionCount":3, "maxAttempts":2, "syncGrade":false, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. They all should be check and follow the pattern of the work item to do followed by what they did for the deliverable.\n- Examine the code and find where each of the deliverable items are located\n- Only ask questions about the code covered by the deliverable section"}
+{"id":"5e2b9c41-7a3d-4f6e-9b18-c4d2e7a0f953", "title":"GitHub Questions", "type":"github-questions", "questionCount":3, "maxAttempts":2, "syncGrade":false, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. These indicate the functionality the learner created in this codebase for this deliverable. All questions should only focus on the functionality referenced in these items.\n- Questions must only focus on evaluating their understand of HTML based upon the code they wrote.\n- Specifically look for questions that demonstrate important concepts for masterying HTML."}
 
 Push the HTML skeleton to your GitHub repository. Then provide URL for your repository.
 
