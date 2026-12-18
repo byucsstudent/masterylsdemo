@@ -28,7 +28,7 @@ A **multiple select** question can have multiple answers. Incorrect selections c
   This is good
 - [ ] This is **not** the right answer
   Not good
-- [x] Another right answer
+- [x] Another right answer. This one will ask AI for the response. If you only select it.
 - [ ] This is **not** the right answer
   Not good
 ```
