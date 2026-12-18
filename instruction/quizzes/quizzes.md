@@ -29,7 +29,6 @@ A **multiple select** question can have multiple answers. Incorrect selections c
 - [ ] This is **not** the right answer
   Not good
 - [x] Another right answer
-  This is good
 - [ ] This is **not** the right answer
   Not good
 ```
