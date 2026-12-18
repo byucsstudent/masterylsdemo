@@ -132,7 +132,7 @@ Provide the URL of your production website.
 
 ## GitHub
 
-Ask questions about a GitHub repository.
+Review the content found in a GitHub repository.
 
 ```masteryls
 {"id":"6b1d1b1e-3d9a-4c2a-9d3e-2f2a7c9a1b44", "title":"GitHub submission", "type":"github-submission", "syncGrade":true, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. They all should be check and follow the pattern of the work item to do followed by what they did for the deliverable.\n- Examine the code and find where each of the deliverable items are located\n- Give feed back on the success/quality/effort of the work for each item"}
@@ -142,7 +142,7 @@ Push the HTML skeleton to your GitHub repository. Then provide URL for your repo
 _Example: https://github.com/webprogramming260/simon-html_
 ```
 
-Review the content found in a GitHub repository.
+Ask questions about a GitHub repository.
 
 ```masteryls
 {"id":"5e2b9c41-7a3d-4f6e-9b18-c4d2e7a0f953", "title":"GitHub Questions", "type":"github-questions", "questionCount":3, "maxAttempts":20, "syncGrade":false, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. These indicate the functionality the learner created in this codebase for this deliverable. All questions should only focus on the functionality referenced in these items.\n- Questions must only focus on evaluating their understand of HTML based upon the code they wrote.\n- Specifically look for questions that demonstrate important concepts for masterying HTML."}
