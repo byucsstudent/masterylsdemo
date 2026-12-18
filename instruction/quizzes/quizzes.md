@@ -145,7 +145,7 @@ _Example: https://github.com/webprogramming260/simon-html_
 Ask questions about a GitHub repository.
 
 ```masteryls
-{"id":"5e2b9c41-7a3d-4f6e-9b18-c4d2e7a0f953", "title":"GitHub Questions", "type":"github-questions", "questionCount":3, "maxAttempts":20, "syncGrade":false, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. These indicate the functionality the learner created in this codebase for this deliverable. All questions should only focus on the functionality referenced in these items.\n- Questions must only focus on evaluating their understand of HTML based upon the code they wrote.\n- Specifically look for questions that demonstrate important concepts for masterying HTML."}
+{"id":"5e2b9c41-7a3d-4f6e-9b18-c4d2e7a0f954", "title":"GitHub Questions", "type":"github-questions", "questionCount":3, "maxAttempts":20, "syncGrade":false, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. These indicate the functionality the learner created in this codebase for this deliverable. All questions should only focus on the functionality referenced in these items.\n- Questions must only focus on evaluating their understand of HTML based upon the code they wrote.\n- Specifically look for questions that demonstrate important concepts for masterying HTML."}
 
 Push the HTML skeleton to your GitHub repository. Then provide URL for your repository.
 
