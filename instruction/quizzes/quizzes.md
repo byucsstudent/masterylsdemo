@@ -166,7 +166,7 @@ _Example: https://github.com/leesjensen/random_
 Ask questions about a GitHub **Legal** repository.
 
 ```masteryls
-{"id":"1ec9ecf8-4688-4fa5-846a-f4de37715fe8","title":"GitHub Questions - Poetry","type":"github-questions","questionCount":3,"maxAttempts":20,"syncGrade":false,"autoGrade":false,"gradingCriteria":"- Examine the repository files for legal briefs. Ask questions about the briefs. Focus on the meaning, mechanics, and strength of position.\n- Specifically determine if the learner understands what a proper brief contains, if the arguments are valid, where the weaknesses are, and if the documents are structured correctly."}
+{"id":"1ec9ecf8-4688-4fa5-846a-f4de37715fe8","title":"GitHub Questions - Legal","type":"github-questions","questionCount":3,"maxAttempts":20,"syncGrade":false,"autoGrade":false,"gradingCriteria":"- Examine the repository files for legal briefs. Ask questions about the briefs. Focus on the meaning, mechanics, and strength of position.\n- Specifically determine if the learner understands what a proper brief contains, if the arguments are valid, where the weaknesses are, and if the documents are structured correctly."}
 
 Provide the URL for a repository of legal briefs.
 
