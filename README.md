@@ -1,5 +1,6 @@
-# Introduction
 ![masteryls-logo-horizontal.png](masteryls-logo-horizontal.png)
+
+# Introduction
 
 Welcome to the demonstration course for MasteryLS. The content is crafted to quickly familiarize you with the major features of MasteryLS while actually experiencing the application. 
 
